@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+env/
+.env
+.DS_Store
+
+# Dataset - too large / not ours to redistribute
+plant-disease-recognition-dataset/
+data/raw/
+data/Train/
+data/Validation/
+data/Test/
+
+# Uncomment below if your .h5 model exceeds GitHub's 100MB limit
+# models/*.h5
